@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Convite Especial 🎨</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            max-width: 420px;
+            width: 100%;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            animation: aparecer 0.8s ease;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .mensagem {
+            font-size: 16px;
+            color: #444;
+        }
+
+        .destaque {
+            color: #ff6b6b;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .card {
+            background: #f7f7f7;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff5252;
+            transform: scale(1.05);
+        }
+
+        #resposta {
+            margin-top: 20px;
+            font-size: 15px;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 Convite Especial 🎉</h1>
+
+    <p class="mensagem">
+        Oi <span class="destaque">Angelinix</span> 👋  
+        <br><br>
+        Que tal uma noite pra advinhar o rabisco do outro?
+    </p>
+
+    <div class="card">
+        <h2>🎨 Gartic</h2>
+        <p><strong>📅 Sexta-feira:</strong> 23/01</p>
+        <p><strong>⏰ Horário:</strong> 22h</p>
+    </div>
+
+    <p class="mensagem">
+        Prometo desenhos horríveis, risadas garantidas  
+        e nenhuma habilidade artística envolvida 😅
+    </p>
+
+    <button id="btnAceitar">Bora jogar 🎮</button>
+
+    <p id="resposta"></p>
+</div>
+
+<script>
+    document.getElementById("btnAceitar").addEventListener("click", () => {
+        const resposta = document.getElementById("resposta");
+        resposta.innerHTML = `
+            Convite enviado com sucesso 😄<br>
+            Sexta-feira, 22h… não vale furar 👀🎨
+        `;
+    });
+</script>
+
+</body>
+</html>
